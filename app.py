@@ -10,7 +10,7 @@ app.secret_key = "super_secret_key"
 
 # Sender credentials (set before running)
 SENDER_EMAIL = "mgoyal2_be23@thapar.edu"
-SENDER_PASSWORD = "qdesqbknmrhoivlk"
+SENDER_PASSWORD = ""
 
 # HTML form template
 HTML_TEMPLATE = """
@@ -175,4 +175,5 @@ if __name__ == '__main__':
     print("--------------------------------------------------")
     print(" FINAL APP STARTED: http://127.0.0.1:5000 ")
     print("--------------------------------------------------")
+
     app.run(debug=True)
